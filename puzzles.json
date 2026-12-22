@@ -8587,8 +8587,9 @@
       "g2d5"
     ],
     "playerColor": "white",
-    "used": false,
-    "addedDate": "2026-11-02T01:42:17.223Z"
+    "used": true,
+    "addedDate": "2026-11-02T01:42:17.223Z",
+    "lastUsed": "2026-12-22T03:33:07.288Z"
   },
   {
     "id": "polgar_3981",
@@ -10082,8 +10083,9 @@
       "d6b7"
     ],
     "playerColor": "white",
-    "used": false,
-    "addedDate": "2026-12-03T21:42:21.923Z"
+    "used": true,
+    "addedDate": "2026-12-03T21:42:21.923Z",
+    "lastUsed": "2026-12-22T03:26:54.102Z"
   },
   {
     "id": "polgar_4387",
@@ -10981,5 +10983,52 @@
     "used": true,
     "addedDate": "2026-12-21T01:28:45.232Z",
     "lastUsed": "2026-12-21T01:34:50.092Z"
+  },
+  {
+    "id": "polgar_3029",
+    "session": "morning",
+    "mateCount": 2,
+    "initialFen": "5K2/5Npk/8/7P/7N/8/8/8 w - - 0 1",
+    "puzzleMoves": [
+      "h4f3",
+      "g7g6",
+      "f3g5"
+    ],
+    "playerColor": "white",
+    "used": false,
+    "addedDate": "2026-12-22T03:26:52.885Z"
+  },
+  {
+    "id": "polgar_4306",
+    "session": "afternoon",
+    "mateCount": 3,
+    "initialFen": "r1b1kb1r/pppp1ppp/5q2/4n3/3KP3/2N3PN/PPP4P/R1BQ1B1R b kq - 0 1",
+    "puzzleMoves": [
+      "f8c5",
+      "d4c5",
+      "f6b6",
+      "c5d5",
+      "b6d6"
+    ],
+    "playerColor": "black",
+    "used": false,
+    "addedDate": "2026-12-22T03:26:52.898Z"
+  },
+  {
+    "id": "polgar_3926",
+    "session": "evening",
+    "mateCount": 3,
+    "initialFen": "r1bq2kr/ppp2p1p/2nb3B/7Q/2pp4/2P5/PP3PPP/RN2R1K1 w - - 0 1",
+    "puzzleMoves": [
+      "h5g5",
+      "d8g5",
+      "e1e8",
+      "d6f8",
+      "e8f8"
+    ],
+    "playerColor": "white",
+    "used": true,
+    "addedDate": "2026-12-22T03:26:52.908Z",
+    "lastUsed": "2026-12-22T03:35:37.711Z"
   }
 ]
